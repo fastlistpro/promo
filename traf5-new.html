@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Traffic 4 Command Center</title>
+<title>The Core Four Command Center</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -46,9 +46,12 @@ h1{
 }
 .grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    grid-template-columns:repeat(2,1fr);
     gap:20px;
     padding: 40px 20px;
+}
+@media(max-width:600px){
+    .grid{ grid-template-columns:1fr; }
 }
 .card{
     background: rgba(255,255,255,0.05);
@@ -157,7 +160,7 @@ h1{
 <body>
 <div class="container">
     <div class="header">
-        <h1>THE TRAFFIC <span class="highlight">4</span></h1>
+        <h1>THE CORE <span class="highlight">FOUR</span></h1>
         <p class="subhead">Four sites. One network. Built to grow your list and your income.</p>
     </div>
     <div class="grid">
@@ -180,7 +183,7 @@ h1{
             "The quality of the leads I generate through FastListPro is higher than those I get from other advertising platforms."
         </div>
     </a>
-    <div class="footer">© 2026 Dev Hobbins – Traffic 4 Hub</div>
+    <div class="footer">© 2026 Dev Hobbins – Core Four Hub</div>
 </div>
 </body>
 </html>
