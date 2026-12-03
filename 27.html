@@ -1,70 +1,184 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <script>
-(function(){
-    var rid = new URLSearchParams(window.location.search).get('rid') || '';
-    var base = 'https://fastlistpro.com/register.php';
-    window.location.replace(rid ? base + '?rid=' + rid : base);
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FastListPro - Get Your Business Noticed</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #100c20;
+    color: #ffffff;
+}
+.hero {
+    min-height: 100vh;
+    padding: 45px 20px;
+    text-align: center;
+    background: radial-gradient(ellipse at top, #47216d, #100c20 75%);
+}
+.brand {
+    font-size: 30px;
+    font-weight: 800;
+    color: #ffd76a;
+    margin-bottom: 8px;
+}
+.tagline {
+    color: #ddd1ef;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+h1 span {
+    color: #ffd76a;
+}
+.intro {
+    max-width: 750px;
+    margin: 0 auto 28px;
+    font-size: 21px;
+    line-height: 1.5;
+    color: #eee6fa;
+}
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 950px;
+    margin: 0 auto 32px;
+}
+.feature {
+    flex: 1 1 240px;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,215,106,.3);
+    border-radius: 16px;
+    padding: 22px 16px;
+}
+.symbol {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+.feature h2 {
+    font-size: 21px;
+    color: #ffd76a;
+    margin-bottom: 10px;
+}
+.feature p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+.cta {
+    display: inline-block;
+    background: linear-gradient(135deg,#ffe58b,#ffb52e);
+    color: #21122e;
+    padding: 19px 48px;
+    border-radius: 50px;
+    font-size: 24px;
+    font-weight: 900;
+    text-decoration: none;
+    box-shadow: 0 0 25px rgba(255,195,60,.45);
+    transition: transform .2s;
+}
+.cta:hover {
+    transform: scale(1.04);
+}
+.note {
+    margin-top: 18px;
+    font-size: 16px;
+    color: #e4d9f4;
+}
+.footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #bcb0cf;
+}
+</style>
+</head>
+<body>
+
+<main class="hero">
+
+    <div class="brand">FastListPro</div>
+    <div class="tagline">
+        Advertising for Ambitious Professionals
+    </div>
+
+    <h1>Get Your Business<br>
+        <span>NOTICED!</span>
+    </h1>
+
+    <p class="intro">
+        Put your promotions in front of fellow marketers,
+        earn advertising credits and discover new
+        opportunities to grow your online business.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <div class="symbol">📣</div>
+            <h2>Promote Your Offers</h2>
+            <p>Share your websites, products and business
+            opportunities through our advertising platform.</p>
+        </div>
+
+        <div class="feature">
+            <div class="symbol">💌</div>
+            <h2>Read &amp; Earn</h2>
+            <p>Earn advertising credits by reading
+            member mailings and use them to promote
+            your own offers.</p>
+        </div>
+
+        <div class="feature">
+            <div class="symbol">🚀</div>
+            <h2>Grow Your Reach</h2>
+            <p>Build your referral network and earn
+            commissions on qualifying purchases.</p>
+        </div>
+
+    </div>
+
+    <a id="joinBtn"
+       class="cta"
+       href="https://fastlistpro.com/register.php?rid=2">
+        JOIN FREE TODAY
+    </a>
+
+    <p class="note">
+        Free to Join &bull; No Credit Card Required
+    </p>
+
+    <div class="footer">
+        FastListPro &copy; 2026<br>
+        Promote. Connect. Grow.
+    </div>
+
+</main>
+
+<script>
+(function () {
+    const params = new URLSearchParams(window.location.search);
+    let rid = params.get('rid') || '2';
+
+    if (rid === '1' || rid.toLowerCase() === 'admin') {
+        rid = '2';
+    }
+
+    document.getElementById('joinBtn').href =
+        'https://fastlistpro.com/register.php?rid=' +
+        encodeURIComponent(rid);
 })();
 </script>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <title>FastListPro - Advertising For Ambitious Professionals</title>
-    <meta name="description" content="FastListPro is a credit-based viral mailer that lets you earn credits by reading emails and send your promotions to engaged marketers. Free to join with instant mailing credits." />
-    <meta name="author" content="FastListPro" />
-    <meta name="keywords" content="viral mailer, safelist, email marketing, credit-based mailer, free traffic, list building, affiliate marketing, solo ads" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://fastlistpro.com/" />
 
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://fastlistpro.com/" />
-    <meta property="og:title" content="FastListPro - Advertising For Ambitious Professionals" />
-    <meta property="og:description" content="Earn credits by reading emails. Send your promotions to engaged marketers. Free viral mailer with instant mailing credits." />
-    <meta property="og:image" content="https://fastlistpro.com/og-image.png" />
-    <meta property="og:site_name" content="FastListPro" />
-    <meta property="og:locale" content="en_US" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://fastlistpro.com/" />
-    <meta name="twitter:title" content="FastListPro - Advertising For Ambitious Professionals" />
-    <meta name="twitter:description" content="Credit-based viral mailer for ambitious professionals. Earn by reading, send to engaged marketers." />
-    <meta name="twitter:image" content="https://fastlistpro.com/og-image.png" />
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "FastListPro",
-      "url": "https://fastlistpro.com",
-      "logo": "https://fastlistpro.com/logo.png",
-      "description": "Credit-based viral mailer and email marketing platform for ambitious professionals"
-    }
-    </script>
-
-    <meta name="theme-color" content="#6b21a8" />
-    <meta name="msapplication-TileColor" content="#6b21a8" />
-    <script type="module" crossorigin src="/assets/index-BO-SYMY1.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-PGk96hdV.css">
-    <script defer src="https://fastlistpro.com/~flock.js" data-proxy-url="https://fastlistpro.com/~api/analytics"></script>
-  </head>
-  <body>
-    <div id="root"></div>
-
-    <script>
-    (function() {
-      const urlParams = new URLSearchParams(window.location.search);
-      let rid = urlParams.get('rid') || '2';
-      // Force default to 2 if empty, 1, or admin
-      if (rid === '1' || rid === '' || rid.toLowerCase() === 'admin') rid = '2';
-      
-      const signupUrl = "https://fastlistpro.com/auth?tab=signup&rid=" + encodeURIComponent(rid);
-      
-      document.querySelectorAll('a[href*="fastlistpro.com"]').forEach(link => {
-        link.href = signupUrl;
-      });
-    })();
-    </script>
-  </body>
+</body>
 </html>
