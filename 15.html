@@ -1,10 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FastListPro - Cash Contest Celebration</title>
+<title>FastListPro - Promote. Earn. Celebrate!</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:#0a0a1a;color:#e0e0e0;overflow-x:hidden}
@@ -22,20 +22,20 @@ h1{font-size:clamp(32px,5vw,60px);font-weight:900;background:linear-gradient(135
 <body>
 
 <div class="hero">
-    <div class="badge">🔥 Limited Time Event</div>
-    <h1>The Cash Contest<br>Celebration is LIVE!</h1>
-    
+    <div class="badge">🔥 Your Next Opportunity</div>
+    <h1>Promote. Earn.<br>Celebrate!</h1>
+
     <div class="prize-banner">
-        <span class="prize-text">WE ARE GIVING AWAY</span>
-        <span class="prize-amount">$85.00+</span>
-        <span class="prize-text">IN MONTHLY CASH PRIZES</span>
+        <span class="prize-text">BUILD YOUR BUSINESS WITH</span>
+        <span class="prize-amount">REAL REWARDS</span>
+        <span class="prize-text">Earn advertising credits and referral commissions with FastListPro.</span>
     </div>
 
-    <a id="contestBtn" href="https://fastlistpro.com/register.php?rid=2" class="cta-btn">Join The Celebration</a>
-    
+    <a id="contestBtn" href="https://fastlistpro.com/register.php?rid=2" class="cta-btn">Join Free Today</a>
+
     <div class="footer">
         FastListPro &copy; 2026<br>
-        Real Traffic. Real People. Real Cash.
+        Real Traffic. Real People. Real Rewards.
     </div>
 </div>
 
@@ -44,9 +44,9 @@ h1{font-size:clamp(32px,5vw,60px);font-weight:900;background:linear-gradient(135
   const urlParams = new URLSearchParams(window.location.search);
   let rid = urlParams.get('rid') || '2';
   if (rid === '1' || rid === '' || rid.toLowerCase() === 'admin') rid = '2';
-  
+
   const signupUrl = "https://fastlistpro.com/register.php?rid=" + encodeURIComponent(rid);
-  
+
   document.querySelectorAll('a[href*="fastlistpro.com"]').forEach(link => {
     link.href = signupUrl;
   });
