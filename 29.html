@@ -1,13 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <script>
-(function(){
-    var rid = new URLSearchParams(window.location.search).get('rid') || '';
-    var base = 'https://fastlistpro.com/register.php';
-    window.location.replace(rid ? base + '?rid=' + rid : base);
-})();
-</script>
+  
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FastListPro - Not Your Average Safelist</title>
@@ -32,7 +26,7 @@ li{margin:10px 0;font-size:15px;}
 <li>Anti-abuse system built in</li>
 </ul>
 <p style="text-align:center;margin-top:30px;">
-<a class="glow-button" href="https://fastlistpro.com/auth?tab=signup&rid=2">Click Here To Join FastListPro Free</a>
+<a class="glow-button" href="https://fastlistpro.com/register.php?rid=2">Click Here To Join FastListPro Free</a>
 </p>
 </td></tr>
 </table>
@@ -43,7 +37,7 @@ li{margin:10px 0;font-size:15px;}
   let rid = urlParams.get('rid') || '2';
   if (rid === '1' || rid === '' || rid.toLowerCase() === 'admin') rid = '2';
   
-  const signupUrl = "https://fastlistpro.com/auth?tab=signup&rid=" + encodeURIComponent(rid);
+  const signupUrl = "https://fastlistpro.com/register.php?rid=" + encodeURIComponent(rid);
   
   document.querySelectorAll('a[href*="fastlistpro.com"]').forEach(link => {
     link.href = signupUrl;

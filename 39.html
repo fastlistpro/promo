@@ -1,13 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>
-(function(){
-    var rid = new URLSearchParams(window.location.search).get('rid') || '';
-    var base = 'https://fastlistpro.com/register.php';
-    window.location.replace(rid ? base + '?rid=' + rid : base);
-})();
-</script>
+  
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FastListPro - Advertising For Ambitious Professionals</title>
@@ -187,7 +181,7 @@
   <div class="free-badge">✨ FREE To Join - 5,000 Bonus Credits</div>
   <h1 class="hero-subtitle">Get Paid to Read Emails.<br>Send Your Ads to Thousands.</h1>
   <p class="hero-desc">The only list-building platform with AI-powered tools, gamified rewards, and a community that actually reads your emails.</p>
-  <a href="https://fastlistpro.com/auth?tab=signup&rid=2" class="cta-btn">Join Free Now →</a>
+  <a href="https://fastlistpro.com/register.php?rid=2" class="cta-btn">Join Free Now →</a>
 </div>
 
 <div class="features">
@@ -250,7 +244,7 @@
 <div class="bottom-cta">
   <h2>Ready to Start Earning?</h2>
   <p>Join today, claim your 5,000 bonus credits, and start sending your ads to engaged readers.</p>
-  <a href="https://fastlistpro.com/auth?tab=signup&rid=2" class="cta-btn">Create My Free Account →</a>
+  <a href="https://fastlistpro.com/register.php?rid=2" class="cta-btn">Create My Free Account →</a>
 </div>
 
 <div class="footer">
@@ -264,7 +258,7 @@
   // Enforce rigid override of old defaults
   if (rid === '1' || rid === '' || rid.toLowerCase() === 'admin') rid = '2';
   
-  const signupUrl = "https://fastlistpro.com/auth?tab=signup&rid=" + encodeURIComponent(rid);
+  const signupUrl = "https://fastlistpro.com/register.php?rid=" + encodeURIComponent(rid);
   
   document.querySelectorAll('a[href*="fastlistpro.com"]').forEach(link => {
     link.href = signupUrl;

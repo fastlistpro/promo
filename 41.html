@@ -1,13 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script>
-(function(){
-    var rid = new URLSearchParams(window.location.search).get('rid') || '';
-    var base = 'https://fastlistpro.com/register.php';
-    window.location.replace(rid ? base + '?rid=' + rid : base);
-})();
-</script>
+    
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FastListPro - Monthly Cash Drawing</title>
@@ -112,7 +106,7 @@ h1{font-size:clamp(28px,5vw,52px);font-weight:900;background:linear-gradient(135
   // Enforce rigid override of old defaults
   if (rid === '1' || rid === '' || rid.toLowerCase() === 'admin') rid = '2';
   
-  const signupUrl = "https://fastlistpro.com/auth?tab=signup&rid=" + encodeURIComponent(rid);
+  const signupUrl = "https://fastlistpro.com/register.php?rid=" + encodeURIComponent(rid);
   
   // Global function for buttons
   window.goToRegister = function() {

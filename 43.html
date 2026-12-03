@@ -1,13 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>
-(function(){
-    var rid = new URLSearchParams(window.location.search).get('rid') || '';
-    var base = 'https://fastlistpro.com/register.php';
-    window.location.replace(rid ? base + '?rid=' + rid : base);
-})();
-</script>
+  
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>March Madness at FastListPro</title>
@@ -171,7 +165,7 @@ Refer <strong>Member #600</strong> and win <strong>$5.00 Cash Bonus!</strong>
 </div>
 
 <div class="cta-section">
-<a href="https://fastlistpro.com/join.php" class="cta-btn" id="mainCTA">
+<a href="https://fastlistpro.com/register.php" class="cta-btn" id="mainCTA">
 ⚡ Join FREE & Compete!
 </a>
 </div>
@@ -189,7 +183,7 @@ Refer <strong>Member #600</strong> and win <strong>$5.00 Cash Bonus!</strong>
   if (!rid) rid = '2';
   
   // Construct destination URL
-  const signupUrl = "https://fastlistpro.com/join.php?rid=" + encodeURIComponent(rid);
+  const signupUrl = "https://fastlistpro.com/register.php?rid=" + encodeURIComponent(rid);
   
   // Apply to primary button
   document.getElementById("mainCTA").href = signupUrl;

@@ -1,13 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>
-(function(){
-    var rid = new URLSearchParams(window.location.search).get('rid') || '';
-    var base = 'https://fastlistpro.com/register.php';
-    window.location.replace(rid ? base + '?rid=' + rid : base);
-})();
-</script>
+  
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FastListPro - The Smart Marketer's Choice</title>
@@ -92,7 +86,7 @@ body,html{height:100%;font-family:"Montserrat",sans-serif;}
     <div class="stat"><div class="stat-num">1M+</div><div class="stat-label">Emails Sent</div></div>
     <div class="stat"><div class="stat-num">$25K+</div><div class="stat-label">Paid Out</div></div>
   </div>
-  <a href="https://fastlistpro.com/auth?tab=signup&rid=2" class="cta-btn">Get Started Free</a>
+  <a href="https://fastlistpro.com/register.php?rid=2" class="cta-btn">Get Started Free</a>
   <p class="trust">No credit card needed • Instant access • Cancel anytime</p>
 </div>
 </div>
@@ -104,7 +98,7 @@ body,html{height:100%;font-family:"Montserrat",sans-serif;}
   // Enforce rigid override of old defaults
   if (rid === '1' || rid === '' || rid.toLowerCase() === 'admin') rid = '2';
   
-  const signupUrl = "https://fastlistpro.com/auth?tab=signup&rid=" + encodeURIComponent(rid);
+  const signupUrl = "https://fastlistpro.com/register.php?rid=" + encodeURIComponent(rid);
   
   document.querySelectorAll('a[href*="fastlistpro.com"]').forEach(link => {
     link.href = signupUrl;
